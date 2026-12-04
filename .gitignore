@@ -31,3 +31,6 @@ __pycache__/
 *.safetensors
 .env
 /n20_submission.zip
+/lab20_badminton_results/
+/lab20_badminton_results.zip
+!/runs/**/test_predictions.csv

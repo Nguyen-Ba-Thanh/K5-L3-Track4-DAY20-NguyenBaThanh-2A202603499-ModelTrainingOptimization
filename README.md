@@ -25,6 +25,10 @@ việc bạn chẩn đoán đúng, thay đổi có lý do, và đo trung thực,
    - macOS/Linux dùng `python3 -m venv .venv`, rồi `source .venv/bin/activate`.
    - Chạy `python -m pip install -r requirements.txt`. Nếu dùng GPU NVIDIA, kiểm tra `python -c "import torch; print(torch.cuda.is_available())"`. Nếu trả về `False`, xem [hướng dẫn cài PyTorch CUDA](https://pytorch.org/get-started/locally/).
 
+## Phương án Badminton Vision AI từ Lab18
+
+Xem [hướng dẫn Kaggle](BADMINTON_KAGGLE.md) và import [notebook tự chứa](notebooks/n20_badminton_kaggle.ipynb) để chạy thí nghiệm mô hình cảnh báo hiệu chỉnh sân. Kết quả được đóng gói thành ZIP sau khi đo test.
+
 ## Cần có khi nộp
 
 [Xem cách đặt tên, kiểm hồ sơ và gửi URL fork Public](SUBMISSION.md).

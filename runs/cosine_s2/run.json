@@ -1,0 +1,13 @@
+{
+  "args": {
+    "seed": 2,
+    "technique": "cosine",
+    "epochs": 301,
+    "initial_lr": 0.12,
+    "final_lr": 0.012,
+    "l2": 0.015,
+    "momentum": 0.0
+  },
+  "elapsed_s": 0.05657039799996255,
+  "device": "CPU"
+}

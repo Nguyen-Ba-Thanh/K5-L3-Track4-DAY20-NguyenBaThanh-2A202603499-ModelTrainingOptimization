@@ -1,0 +1,13 @@
+{
+  "args": {
+    "seed": 2,
+    "technique": "l2",
+    "epochs": 301,
+    "initial_lr": 0.12,
+    "final_lr": 0.12,
+    "l2": 0.1,
+    "momentum": 0.0
+  },
+  "elapsed_s": 0.05832182799997554,
+  "device": "CPU"
+}
